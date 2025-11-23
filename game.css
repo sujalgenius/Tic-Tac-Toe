@@ -1,0 +1,55 @@
+/* ====== General Page Styling ====== */
+body {
+    text-align: center;            /* Center all text and elements */
+    font-family: Arial, sans-serif; /* Set clean, modern font */
+    background: #f4f4f4;           /* Light grey background */
+    margin-top: 50px;              /* Add space at the top of the page */
+}
+
+/* ====== Page Title ====== */
+h1 {
+    font-size: 3rem;               /* Large title font size */
+    margin-bottom: 20px;           /* Space between title and game board */
+}
+
+/* ====== Tic Tac Toe Grid Layout ====== */
+#game {
+    width: 300px;                  /* Fixed board width */
+    height: 300px;                 /* Fixed board height (square) */
+    margin: 0 auto;                /* Center the board horizontally */
+    display: grid;                 /* Use CSS Grid layout */
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    gap: 5px;                      /* Space between each cell */
+}
+
+/* ====== Each Tic Tac Toe Cell ====== */
+.cell {
+    width: 100px;                  /* Cell width */
+    height: 100px;                 /* Cell height */
+    background: white;             /* White cell background */
+    font-size: 3rem;               /* Large X/O font size */
+    display: flex;                 /* Use flexbox for centering content */
+    justify-content: center;       /* Center X/O horizontally */
+    align-items: center;           /* Center X/O vertically */
+    cursor: pointer;               /* Show pointer cursor */
+    border-radius: 10px;           /* Round the cell corners */
+    box-shadow: 0 0 5px #aaa;      /* Subtle shadow around cells */
+}
+
+/* ====== Hover effect for better UX ====== */
+.cell:hover {
+    background: #e9e9e9;           /* Light grey when hovered */
+}
+
+/* ====== Status Text (current turn / winner) ====== */
+#status {
+    margin: 20px 0;               /* Space above & below text */
+    font-size: 1.5rem;            /* Medium large font */
+}
+
+/* ====== Restart Button ====== */
+#resetBtn {
+    padding: 10px 20px;           /* Button padding */
+    font-size: 1rem;              /* Font size */
+    cursor: pointer;              /* Pointer cursor */
+}
